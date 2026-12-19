@@ -1,6 +1,6 @@
    <div align="center">
 
-![Github Views](https://views.igorkowalczyk.dev/api/badge/c-utesy?label=Ი⑅𐑼&labelColor=DAD1FE&color=ffffff)
+![Github Views](https://views.igorkowalczyk.dev/api/badge/c-utesy?label=Ი⑅𐑼&labelColor=CCC8DB&color=ffffff)
 
 ###
 <div><sub>sayaka. they s/he ⚢ ~</sub>
