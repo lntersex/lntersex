@@ -8,4 +8,4 @@
 <div><sub>mentally unwell, always iwec
 
 ###
-<sub> [atabook](https://okay.atabook.org) </sub>
+<sub> [atabook](https://okay.atabook.org)‎  ‎ ‎ ‎ ‎ ‎ ‎  ‎   ﹒‎  ‎ ‎ ‎ ‎ ‎ ‎  ‎   [prns . cc](https://pronouns.cc/@important)</sub>
