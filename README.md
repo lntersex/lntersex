@@ -6,6 +6,7 @@
 <div><sub>sayaka. they s/he ⚢ asexual</sub>
 <div><sub>profic, no dni. i block freely</sub>
 <div><sub>yatta & waxwell kin, yatta irl</sub>
+<div><sub>anti-social & socially anxious</sub>
 <div><sub>aiwec, ex friends dniu important
 
 ###
